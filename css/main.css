@@ -462,6 +462,7 @@ input {
   font-size: 11px;
   color: var(--accent);
   margin: 0 0 16px;
+  text-shadow: 0 1px 6px rgba(11, 30, 61, 0.5);
 }
 
 .hero__title {
@@ -471,6 +472,8 @@ input {
   font-size: clamp(40px, 6vw, 76px);
   line-height: 1.02;
   letter-spacing: -0.02em;
+  color: #ffffff;
+  text-shadow: 0 2px 16px rgba(11, 30, 61, 0.5);
 }
 
 .hero__title-line {
@@ -478,15 +481,16 @@ input {
 }
 
 .hero__title-line--muted {
-  color: rgba(244, 246, 251, 0.72);
+  color: rgba(242, 244, 248, 0.75);
   font-weight: 300;
 }
 
 .hero__lede {
   margin: 0 0 28px;
   max-width: 560px;
-  color: var(--text-muted);
+  color: rgba(242, 244, 248, 0.88);
   font-size: clamp(15px, 1.4vw, 18px);
+  text-shadow: 0 1px 8px rgba(11, 30, 61, 0.6);
 }
 
 .hero__actions {
