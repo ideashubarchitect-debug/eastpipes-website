@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Arabic:wght@500;600&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/main.css?v=10" />
+  <link rel="stylesheet" href="css/main.css?v=11" />
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -349,35 +349,129 @@
       </div>
     </section>
 
-    <section class="signup" id="contact" data-reveal>
-      <div class="signup__inner">
-        <h2 data-i18n="signupTitle">Get updates from East Pipes</h2>
-        <p data-i18n="signupSub">Project announcements, technical bulletins, and invitations—straight to your inbox.</p>
-        <form class="signup__form" action="#" method="post">
-          <label class="sr-only" for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" placeholder="Email address" required />
-          <button class="btn btn--primary" type="submit" data-i18n="signupCta">Sign up</button>
-        </form>
-        <p class="signup__fineprint" data-i18n="signupFine">This demo form does not submit anywhere yet—wire it to your marketing platform when ready.</p>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="site-footer__inner">
-      <div class="site-footer__brand">
+
+    <!-- Newsletter band -->
+    <div class="footer-newsletter">
+      <div class="footer-newsletter__inner">
+        <div class="footer-newsletter__copy">
+          <h3 data-i18n="signupTitle">GET NEWS &amp; UPDATES FROM EAST PIPES</h3>
+          <p data-i18n="signupSub">Be the first to know about our latest projects, technical bulletins, and industry news.</p>
+        </div>
+        <form class="footer-newsletter__form" action="#" method="post">
+          <label class="sr-only" for="footer-email">Email</label>
+          <input id="footer-email" name="email" type="email" autocomplete="email" placeholder="Your email" required />
+          <button class="btn btn--primary" type="submit" data-i18n="signupCta">SIGN UP</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main nav columns -->
+    <div class="footer-nav">
+      <div class="footer-nav__inner">
+        <div class="footer-col">
+          <h4 class="footer-col__heading">COMPANY</h4>
+          <ul class="footer-col__list">
+            <li><a href="#">About East Pipes</a></li>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Leadership</a></li>
+            <li><a href="#">Certifications</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__heading">PRODUCTS</h4>
+          <ul class="footer-col__list">
+            <li><a href="#">Spiral Welded Pipes</a></li>
+            <li><a href="#">Pipe Coatings</a></li>
+            <li><a href="#">Custom Solutions</a></li>
+            <li><a href="#">Technical Specs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__heading">INDUSTRIES</h4>
+          <ul class="footer-col__list">
+            <li><a href="#">Oil &amp; Gas</a></li>
+            <li><a href="#">Water Infrastructure</a></li>
+            <li><a href="#">Construction</a></li>
+            <li><a href="#">Industrial</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__heading">SERVICES</h4>
+          <ul class="footer-col__list">
+            <li><a href="#">Engineering Support</a></li>
+            <li><a href="#">Quality Assurance</a></li>
+            <li><a href="#">Logistics</a></li>
+            <li><a href="#">After-Sales</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__heading">MEDIA</h4>
+          <ul class="footer-col__list">
+            <li><a href="#">Press Releases</a></li>
+            <li><a href="#">Technical Bulletins</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Downloads</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__heading">CONTACT</h4>
+          <ul class="footer-col__list">
+            <li><a href="#">Get in Touch</a></li>
+            <li><a href="#">Request a Quote</a></li>
+            <li><a href="#">Supplier Portal</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social row -->
+    <div class="footer-social">
+      <div class="footer-social__inner">
+        <span class="footer-social__label">FOLLOW EAST PIPES ON SOCIAL MEDIA</span>
+        <div class="footer-social__icons">
+          <a href="#" aria-label="YouTube" class="footer-social__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="footer-social__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 1 1 8.3 6.5a1.78 1.78 0 0 1-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0 0 13 14.19V19h-3v-9h2.9v1.3a3.11 3.11 0 0 1 2.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="footer-social__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="#" aria-label="X (Twitter)" class="footer-social__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <div class="footer-bottom__inner">
         <img
           class="logo__full-img logo__full-img--footer"
-        src="images/east-pipes-logo-full.png"
-            onerror="this.onerror=null;this.src='images/east-pipes-logo-full.jpg'"
-            width="220"
-            height="54"
-            alt="East Pipes — أنابيب الشرق"
-            decoding="async"
+          src="images/east-pipes-logo-full.png"
+          onerror="this.onerror=null;this.src='images/east-pipes-logo-full.jpg'"
+          width="160" height="40"
+          alt="East Pipes"
+          decoding="async"
         />
+        <div class="footer-bottom__links">
+          <a href="#">Privacy Policy</a>
+          <span class="footer-bottom__dot">•</span>
+          <a href="#">Terms of Use</a>
+          <span class="footer-bottom__dot">•</span>
+          <a href="#">Cookie Policy</a>
+          <span class="footer-bottom__dot">•</span>
+          <span>© 2026 East Pipes</span>
+        </div>
       </div>
-      <p class="site-footer__note" data-i18n="footerNote">© 2026 East Pipes. Homepage concept inspired by immersive editorial layouts—replace copy with approved legal text.</p>
     </div>
+
   </footer>
 
   <script src="js/main.js" defer></script>
