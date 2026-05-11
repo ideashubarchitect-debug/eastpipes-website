@@ -2,20 +2,35 @@
 
 :root {
   /* East Pipes brand palette */
-  --bg: #04060A;
-  --bg-elevated: #080B11;
-  --surface: #0D1018;
-  --text: #F2F4F8;
-  --text-muted: rgba(242, 244, 248, 0.62);
-  --line: rgba(255, 255, 255, 0.07);
-  --accent: #C49A28;
-  --accent-soft: rgba(196, 154, 40, 0.16);
-  --heat: #D4721A;
-  --steel: #1A5498;
+
+  /* Dark navy — used for hero, image sections, header, footer */
+  --navy:          #0B1E3D;
+  --navy-mid:      #112347;
+  --navy-soft:     #1A3260;
+
+  /* Light — used for content/text sections */
+  --bg:            #F5F7FA;
+  --bg-elevated:   #FFFFFF;
+  --surface:       #EDF0F5;
+
+  /* Text */
+  --text:          #0B1E3D;
+  --text-muted:    rgba(11, 30, 61, 0.58);
+  --text-light:    #F2F4F8;
+  --text-light-muted: rgba(242, 244, 248, 0.65);
+
+  /* Lines */
+  --line:          rgba(11, 30, 61, 0.10);
+  --line-light:    rgba(255, 255, 255, 0.09);
+
+  /* Brand gold */
+  --accent:        #C49A28;
+  --accent-soft:   rgba(196, 154, 40, 0.15);
+  --heat:          #D4721A;
+
   --radius-lg: 22px;
   --radius-md: 14px;
   --header-h: 72px;
-  /* Single consistent horizontal gutter used everywhere */
   --gutter: clamp(20px, 3.5vw, 56px);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
@@ -47,6 +62,80 @@ body {
   background: var(--bg);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Dark sections use navy bg + light text */
+.hero,
+.band,
+.mosaic,
+.stories,
+.feature-band,
+.site-footer {
+  background: var(--navy);
+  color: var(--text-light);
+}
+
+/* Light sections */
+.statement,
+.stats,
+.prose-block,
+.sectors,
+.news,
+.signup {
+  background: var(--bg-elevated);
+  color: var(--text);
+}
+
+.prose-block--alt {
+  background: var(--surface);
+}
+
+.band__copy {
+  background: var(--navy-mid) !important;
+}
+
+.sector-card {
+  background: var(--bg-elevated);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.sector-card p {
+  color: var(--text-muted);
+}
+
+.news-card {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.news-card h3 {
+  color: var(--text);
+}
+
+.news-card p {
+  color: var(--text-muted);
+}
+
+.stat__label {
+  color: var(--text-muted);
+}
+
+.statement__title {
+  color: var(--text);
+}
+
+.statement__kicker {
+  color: var(--accent);
+}
+
+.signup h2 {
+  color: var(--text);
+}
+
+.signup p {
+  color: var(--text-muted);
 }
 
 img {
@@ -118,15 +207,15 @@ input {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(4, 6, 10, 0.92) 60%, rgba(4, 6, 10, 0));
+  background: linear-gradient(to bottom, rgba(11, 30, 61, 0.92) 60%, rgba(11, 30, 61, 0));
   pointer-events: none;
   transition: background 0.35s var(--ease-out), backdrop-filter 0.35s;
 }
 
 .site-header[data-scrolled="true"]::before {
-  background: rgba(4, 6, 10, 0.96);
+  background: rgba(11, 30, 61, 0.97);
   backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(196, 154, 40, 0.2);
+  border-bottom: 1px solid rgba(196, 154, 40, 0.25);
 }
 
 .logo {
@@ -213,7 +302,7 @@ input {
   position: fixed;
   inset: var(--header-h) 0 auto 0;
   padding: 18px clamp(18px, 4vw, 48px) 22px;
-  background: rgba(4, 6, 10, 0.97);
+  background: rgba(11, 30, 61, 0.97);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(16px);
   transform: translateY(-8px);
@@ -1248,7 +1337,7 @@ input {
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 32px clamp(18px, 4vw, 48px) 48px;
-  background: #030508;
+  background: #0B1E3D;
 }
 
 .site-footer__inner {
