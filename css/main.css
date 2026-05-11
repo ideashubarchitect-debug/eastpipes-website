@@ -1285,7 +1285,7 @@ input {
 .signup {
   padding: clamp(64px, 10vw, 120px) clamp(18px, 4vw, 48px);
   border-top: 1px solid var(--line);
-  background: radial-gradient(60% 80% at 20% 0%, rgba(47, 111, 235, 0.12), transparent 55%), #06070a;
+  background: var(--surface);
 }
 
 .signup__inner {
@@ -1321,7 +1321,8 @@ input {
   max-width: 360px;
   border-radius: 999px;
   border: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--bg-elevated);
+  color: var(--text);
   padding: 14px 18px;
 }
 
