@@ -4,7 +4,7 @@ const translations = {
     heroTitle1: "East Pipes",
     heroTitle2: "Built to carry what matters",
     heroLede:
-      "Large-diameter spiral welded pipe, engineered for energy, water, and industrial networks—manufactured with precision at scale.",
+      "Large-diameter spiral welded steel pipe for energy, water, and industrial programmes—with governance, QA discipline, and logistics depth that institutional buyers and investors expect from a listed-grade manufacturer.",
     heroCta1: "Explore the company",
     heroCta2: "Request capabilities",
     band1Title: "A gateway for critical infrastructure",
@@ -13,13 +13,14 @@ const translations = {
     band1Link: "See how we manufacture",
     statementKicker: "A new chapter in Saudi industry",
     statementTitle:
-      "East Pipes is advancing large-scale steel pipe production—combining modern plants, disciplined quality systems, and people who know heavy industry.",
+      "East Pipes combines modern plants, audit-ready quality systems, and transparent governance habits—so capital markets, owners, and EPC partners can underwrite long-cycle infrastructure with confidence.",
     band2Title: "Powering projects with capacity",
     band2Lede:
       "From the melt of sparks on the shop floor to automated welding arcs—our lines are built for throughput, repeatability, and traceability.",
     band2Link: "Inside our quality systems",
     statsTitle: "This is East Pipes",
     statsToc1: "About us",
+    statsToc4: "Investors",
     statsToc2: "Capabilities",
     statsToc3: "Responsibility",
     stat1: "Years of collective expertise across teams",
@@ -77,19 +78,60 @@ const translations = {
     news2e: "Programs that keep teams protected around high-energy equipment and heavy lifts.",
     news3t: "Sustainability roadmap",
     news3e: "Efficiency, waste reduction, and responsible operations—reported with transparency.",
-    signupTitle: "Get updates from East Pipes",
-    signupSub: "Project announcements, technical bulletins, and invitations—straight to your inbox.",
-    signupCta: "Sign up",
+    trust1Label: "Governance & disclosure",
+    trust1Hint: "Processes structured for oversight and audit readiness",
+    trust2Label: "Quality assurance",
+    trust2Hint: "Documented inspection, traceability, and standards alignment",
+    trust3Label: "Industrial scale",
+    trust3Hint: "Capacity and logistics tuned for national programmes",
+    trust4Label: "EPC partnership",
+    trust4Hint: "Technical and commercial teams aligned to major contractors",
+    instEyebrow: "Investors, buyers & partners",
+    instTitle: "Confidence built for scrutiny",
+    instLede:
+      "Whether you are underwriting capacity, awarding an EPC package, or safeguarding a multi-year pipeline programme, East Pipes presents manufacturing depth, disciplined governance, and disclosure habits aligned with listed-company expectations.",
+    ir1k: "Reporting",
+    ir1t: "Financial information",
+    ir1e: "Annual reports, filings, and performance commentary—published as your disclosure programme requires.",
+    ir2k: "Leadership",
+    ir2t: "Corporate governance",
+    ir2e: "Board oversight, policies, and ethics frameworks designed for transparent decision-making.",
+    ir3k: "Markets",
+    ir3t: "Announcements & newsroom",
+    ir3e: "Material updates, expansions, and strategic milestones—centralised for analysts and media.",
+    ir4k: "Investor relations",
+    ir4t: "Dedicated IR contact",
+    ir4e: "Coordinate site visits, data rooms, and management access through a single IR workflow.",
+    irCta: "Learn more →",
+    instDisclaimer:
+      "Replace outbound links above with your approved investor portal, regulatory filings host, and IR inbox when ready. This layout is structured so analysts and institutions immediately recognise familiar disclosure patterns.",
+    procEyebrow: "For procurement & engineering leaders",
+    procTitle: "Bid-ready. Audit-ready. Programme-aligned.",
+    procLede:
+      "Technical buyers receive datasheets, inspection records, and logistics planning that stand up in tender rooms—so risk committees see East Pipes as a bankable supply chain partner, not a single-order vendor.",
+    proc1t: "Technical documentation",
+    proc1e: "Specifications, coatings guidance, and weld maps packaged for owner engineers and independent inspectors.",
+    proc2t: "Traceability & QA",
+    proc2e: "Material IDs, test certificates, and digital dossiers that mirror international oil, gas, and water utility expectations.",
+    proc3t: "Schedule certainty",
+    proc3e: "Parallel lines, crane pathways, and port coordination engineered around peak loading—not optimistic spreadsheets.",
+    proc4t: "Executive engagement",
+    proc4e: "Commercial and technical leadership available for programme reviews, lender meetings, and escalation protocols.",
+    procCta1: "Request tender package",
+    procCta2: "Review quality systems",
+    signupTitle: "GET NEWS & UPDATES FROM EAST PIPES",
+    signupSub: "Announcements for analysts, procurement leads, and project owners—technical bulletins, milestones, and invitations.",
+    signupCta: "SIGN UP",
     signupFine: "This demo form does not submit anywhere yet—wire it to your marketing platform when ready.",
     footerNote:
-      "© {year} East Pipes. Homepage concept inspired by immersive editorial layouts—replace copy with approved legal text.",
+      "© {year} East Pipes. Replace placeholder investor links with approved disclosures; ensure materials comply with your listing authority before publication.",
   },
   ar: {
     heroEyebrow: "بنية تحتية فولاذية لمنطقة نامية",
     heroTitle1: "أنابيب الشرق",
     heroTitle2: "صُممت لتحمل ما يهمّ",
     heroLede:
-      "أنابيب فولاذية لولبية كبيرة القطر، مصممة لشبكات الطاقة والمياه والصناعة—بإنتاج دقيق وبكفاءة عالية.",
+      "أنابيب فولاذية لولبية كبيرة القطر لبرامج الطاقة والمياه والصناعة—مع حوكمة وأنظمة جودة وعمق لوجستي يتوقعه المشترون المؤسسيون والمستثمرون من مصنع بمعايير الشركات المدرجة.",
     heroCta1: "استكشف الشركة",
     heroCta2: "اطلب ملف القدرات",
     band1Title: "بوابة للبنية التحتية الحيوية",
@@ -98,13 +140,14 @@ const translations = {
     band1Link: "كيف نصنع",
     statementKicker: "فصل جديد للصناعة السعودية",
     statementTitle:
-      "تطوّر أنابيب الشرق إنتاج الأنابيب الفولاذية واسعة النطاق—بدمج منشآت حديثة وأنظمة جودة صارمة وفرق تعرف الصناعة الثقيلة.",
+      "يجمع أنابيب الشرق منشآت حديثة وأنظمة جودة جاهزة للتدقيق وعادات حوكمة شفافة—ليغرف أسواق رأس المال والمالكون ومقاولو EPC الثقة في استدامة البنية التحتية طويلة الأجل.",
     band2Title: "دعم المشاريع بالطاقة الإنتاجية",
     band2Lede:
       "من شرارات الورش إلى أقواس اللحام الآلي—خطوطنا مبنية للإنتاجية والتكرار وتتبع الموثوقية.",
     band2Link: "داخل أنظمة الجودة",
     statsTitle: "هذا هو أنابيب الشرق",
     statsToc1: "من نحن",
+    statsToc4: "المستثمرون",
     statsToc2: "القدرات",
     statsToc3: "المسؤولية",
     stat1: "سنوات خبرة تراكمية عبر الفرق",
@@ -162,7 +205,48 @@ const translations = {
     news2e: "برامج تحمي الفرق حول المعدات عالية الطاقة والرفع الثقيل.",
     news3t: "خارطة طريق الاستدامة",
     news3e: "كفاءة وتقليل الهدر وتشغيل مسؤول—بشفافية.",
-    signupTitle: "احصل على تحديثات من أنابيب الشرق",
+    trust1Label: "الحوكمة والإفصاح",
+    trust1Hint: "عمليات مهيكلة للرقابة والاستعداد للتدقيق",
+    trust2Label: "ضمان الجودة",
+    trust2Hint: "فحص موثّق وتتبع ومواءمة مع المعايير",
+    trust3Label: "الحجم الصناعي",
+    trust3Hint: "قدرة ولوجستيات لبرامج وطنية",
+    trust4Label: "شراكة المقاولين",
+    trust4Hint: "فرق تقنية وتجارية تخدم مقاولي المشاريع الكبرى",
+    instEyebrow: "المستثمرون والمشترون والشركاء",
+    instTitle: "ثقة تتحمل التدقيق",
+    instLede:
+      "سواء كنت تقيّم القدرة الإنتاجية أو تعقد حزمة EPC أو تحمي برنامج أنابيب متعدد السنوات، يعرض أنابيب الشرق عمق التصنيع وحوكمة صارمة وعادات إفصاح بمعاييل الشركات المدرجة.",
+    ir1k: "التقارير",
+    ir1t: "المعلومات المالية",
+    ir1e: "التقارير السنوية والإيداعات والتعليقات على الأداء—بحسب برنامج الإفصاح لديكم.",
+    ir2k: "القيادة",
+    ir2t: "حوكمة الشركات",
+    ir2e: "إشراف مجلس الإدارة وسياسات وأخلاقيات تدعم قرارات شفافة.",
+    ir3k: "الأسواق",
+    ir3t: "الإعلانات وغرفة الأخبار",
+    ir3e: "تحديثات جوهرية وتوسعات ومحطات استراتيجية—مركزة للمحللين والإعلام.",
+    ir4k: "علاقات المستثمرين",
+    ir4t: "جهة اتصال للعلاقات الاستثمارية",
+    ir4e: "تنسيق زيارات الموقع وغرف البيانات ولقاءات الإدارة عبر مسار واحد.",
+    irCta: "المزيد ←",
+    instDisclaimer:
+      "استبدل الروابط أعلاه ببوابة المستثمرين المعتمدة ومضيف الإيداعات التنظيمية وبريد العلاقات الاستثمارية عند الجاهزية.",
+    procEyebrow: "لقادة المشتريات والهندسة",
+    procTitle: "جاهز للعطاءات. جاهز للتدقيق. متوافق مع البرامج.",
+    procLede:
+      "يستلم المشترون الفنيون جداول البيانات وسجلات الفحص وتخطيط اللوجستيات التي تصمد في قاعات العطاءات—ليُنظر لأنابيب الشرق كشريك سلسلة إمداد موثوق لا كمورد طلب واحد.",
+    proc1t: "الوثائق الفنية",
+    proc1e: "مواصفات وإرشادات الطلاء وخرائط اللحام ملفوفة لمهندسي المالك والمفتشين المستقلين.",
+    proc2t: "التتبع وضمان الجودة",
+    proc2e: "معرّفات المواد وشهادات الاختبار وملفات رقمية بمعايير النفط والغاز والمياه الدولية.",
+    proc3t: "جدولة أكيدة",
+    proc3e: "خطوط متوازية وممرات رافعات وتنسيق موانئ مصمم لذروة التحميل لا لجداول متفائلة.",
+    proc4t: "مشاركة الإدارة التنفيذية",
+    proc4e: "قيادة تجارية وفنية لمراجعات البرامج ولقاءات المقرضين وبروتوكولات التصعيد.",
+    procCta1: "اطلب حزمة العطاء",
+    procCta2: "راجع أنظمة الجودة",
+    signupTitle: "احصل على آخر أخبار أنابيب الشرق",
     signupSub: "إعلانات المشاريع والنشرات التقنية والدعوات—إلى بريدك.",
     signupCta: "اشترك",
     signupFine: "هذا النموذج تجريبي ولا يرسل بيانات بعد—اربطه بمنصة التسويق لاحقاً.",
@@ -309,11 +393,12 @@ function setupCounters() {
 }
 
 function setupForm() {
-  const form = document.querySelector(".signup__form");
-  form?.addEventListener("submit", (e) => {
-    e.preventDefault();
-    form.reset();
-    alert(currentLang === "ar" ? "تم استلام الطلب (تجريبي)." : "Request received (demo).");
+  document.querySelectorAll(".footer-newsletter__form").forEach((form) => {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      form.reset();
+      alert(currentLang === "ar" ? "تم استلام الطلب (تجريبي)." : "Request received (demo).");
+    });
   });
 }
 
