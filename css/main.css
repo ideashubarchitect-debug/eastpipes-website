@@ -17,10 +17,16 @@
   --steel: #1A5498;
   --radius-lg: 22px;
   --radius-md: 14px;
-  --header-h: 76px;
+  --header-h: 68px;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --font-display: "Outfit", "Inter", system-ui, sans-serif;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --header-h: 60px;
+  }
 }
 
 *,
@@ -100,12 +106,12 @@ input {
   pointer-events: auto;
   max-width: 1440px;
   margin: 0 auto;
-  padding: 0 clamp(18px, 4vw, 48px);
+  padding: 0 clamp(14px, 4vw, 48px);
   height: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 12px;
 }
 
 .site-header::before {
@@ -133,14 +139,21 @@ input {
 }
 
 .logo__full-img {
-  width: clamp(170px, 19vw, 260px);
+  width: clamp(120px, 28vw, 220px);
   height: auto;
   object-fit: contain;
   flex-shrink: 0;
+  display: block;
+}
+
+@media (min-width: 600px) {
+  .logo__full-img {
+    width: clamp(160px, 18vw, 240px);
+  }
 }
 
 .logo__full-img--footer {
-  width: clamp(150px, 16vw, 220px);
+  width: clamp(130px, 18vw, 200px);
   height: auto;
 }
 
@@ -152,13 +165,14 @@ input {
 .nav__toggle {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.04);
   border-radius: 999px;
-  padding: 10px 14px;
+  padding: 8px 12px;
   cursor: pointer;
   transition: border-color 0.2s, background 0.2s;
+  flex-shrink: 0;
 }
 
 .nav__toggle:hover {
@@ -282,10 +296,10 @@ input {
 /* Hero */
 .hero {
   position: relative;
-  min-height: 100vh;
+  min-height: 100svh;
   display: grid;
   align-items: end;
-  padding: calc(var(--header-h) + 48px) clamp(18px, 4vw, 48px) 64px;
+  padding: calc(var(--header-h) + 32px) clamp(14px, 4vw, 48px) clamp(40px, 6vh, 80px);
   overflow: clip;
 }
 
@@ -1225,10 +1239,18 @@ input {
   max-width: 1200px;
   margin: 0 auto;
   display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  justify-content: space-between;
-  align-items: center;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+@media (min-width: 640px) {
+  .site-footer__inner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
 }
 
 .site-footer__brand {
