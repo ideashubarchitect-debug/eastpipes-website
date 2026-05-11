@@ -1,0 +1,17 @@
+Logo (full wordmark):
+
+east-pipes-logo-full.svg  — primary logo used in header/footer (already wired).
+If you share official vector/PNG, replace this file with the approved brand asset.
+
+Drop East Pipes photos here using these filenames (JPG or WebP):
+
+hero.jpg              — full-bleed homepage hero (welding/sparks or tunnel shot)
+band-gateway.jpg      — first split section, left media
+band-plant.jpg        — second split section, left media
+mosaic-1.jpg … mosaic-6.jpg — six-tile grid (manufacturing moments)
+story-lab.jpg         — lab / quality card
+story-campus.jpg      — people / uniforms / HQ exterior
+story-aerial.jpg      — wide plant / overhead floor
+feature-port.jpg      — wide feature band (e.g. logistics / port / site)
+
+No external stock images are used anymore.
