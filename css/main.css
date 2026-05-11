@@ -106,7 +106,7 @@ input {
   pointer-events: auto;
   max-width: 1440px;
   margin: 0 auto;
-  padding: 0 clamp(14px, 4vw, 48px);
+  padding: 0 clamp(18px, 5vw, 80px);
   height: 100%;
   display: flex;
   align-items: center;
@@ -202,7 +202,7 @@ input {
 .nav__panel {
   position: fixed;
   inset: var(--header-h) 0 auto 0;
-  padding: 18px clamp(18px, 4vw, 48px) 22px;
+  padding: 18px clamp(18px, 5vw, 80px) 22px;
   background: rgba(4, 6, 10, 0.97);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(16px);
@@ -298,9 +298,16 @@ input {
   position: relative;
   min-height: 100svh;
   display: grid;
-  align-items: end;
-  padding: calc(var(--header-h) + 32px) clamp(14px, 4vw, 48px) clamp(40px, 6vh, 80px);
+  align-items: center;
+  padding: calc(var(--header-h) + 48px) clamp(18px, 5vw, 80px) clamp(60px, 8vh, 100px);
   overflow: clip;
+}
+
+@media (min-width: 980px) {
+  .hero {
+    align-items: end;
+    padding-bottom: clamp(80px, 10vh, 120px);
+  }
 }
 
 /* Full-bleed photos: <img> in HTML (paths relative to index.html). Fallback sits under preferred; onerror removes preferred if file missing. */
@@ -430,7 +437,7 @@ input {
 
 .scroll-hint {
   position: absolute;
-  right: clamp(18px, 4vw, 48px);
+  right: clamp(18px, 5vw, 80px);
   bottom: 28px;
   width: 44px;
   height: 72px;
@@ -586,7 +593,7 @@ input {
 
 /* Statement */
 .statement {
-  padding: clamp(64px, 10vw, 120px) clamp(18px, 4vw, 48px);
+  padding: clamp(64px, 10vw, 120px) clamp(18px, 5vw, 80px);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   background: linear-gradient(180deg, rgba(17, 20, 28, 0.4), rgba(5, 6, 8, 0.9));
@@ -616,7 +623,7 @@ input {
 
 /* Stats */
 .stats {
-  padding: clamp(56px, 8vw, 96px) clamp(18px, 4vw, 48px);
+  padding: clamp(56px, 8vw, 96px) clamp(18px, 5vw, 80px);
   display: grid;
   gap: clamp(32px, 5vw, 48px);
   max-width: 1240px;
@@ -717,7 +724,7 @@ input {
 
 /* Prose blocks */
 .prose-block {
-  padding: clamp(48px, 8vw, 88px) clamp(18px, 4vw, 48px);
+  padding: clamp(48px, 8vw, 88px) clamp(18px, 5vw, 80px);
   border-top: 1px solid var(--line);
 }
 
@@ -744,7 +751,7 @@ input {
 
 /* Mosaic */
 .mosaic {
-  padding: clamp(56px, 8vw, 96px) clamp(18px, 4vw, 48px);
+  padding: clamp(56px, 8vw, 96px) clamp(18px, 5vw, 80px);
   border-top: 1px solid var(--line);
 }
 
@@ -876,7 +883,7 @@ input {
 }
 
 .stories__head {
-  padding: 0 clamp(18px, 4vw, 48px) 24px;
+  padding: 0 clamp(18px, 5vw, 80px) 24px;
 }
 
 .stories__title {
@@ -890,7 +897,7 @@ input {
   display: flex;
   gap: 12px;
   overflow-x: auto;
-  padding: 0 clamp(18px, 4vw, 48px) 8px;
+  padding: 0 clamp(18px, 5vw, 80px) 8px;
   scroll-snap-type: x mandatory;
 }
 
@@ -1046,7 +1053,7 @@ input {
 
 /* Sectors */
 .sectors {
-  padding: clamp(64px, 9vw, 110px) clamp(18px, 4vw, 48px);
+  padding: clamp(64px, 9vw, 110px) clamp(18px, 5vw, 80px);
   border-top: 1px solid var(--line);
   max-width: 1200px;
   margin: 0 auto;
@@ -1118,7 +1125,7 @@ input {
 
 /* News */
 .news {
-  padding: clamp(56px, 8vw, 96px) clamp(18px, 4vw, 48px);
+  padding: clamp(56px, 8vw, 96px) clamp(18px, 5vw, 80px);
   border-top: 1px solid var(--line);
   max-width: 1200px;
   margin: 0 auto;
@@ -1177,7 +1184,7 @@ input {
 
 /* Signup */
 .signup {
-  padding: clamp(64px, 10vw, 120px) clamp(18px, 4vw, 48px);
+  padding: clamp(64px, 10vw, 120px) clamp(18px, 5vw, 80px);
   border-top: 1px solid var(--line);
   background: radial-gradient(60% 80% at 20% 0%, rgba(47, 111, 235, 0.12), transparent 55%), #06070a;
 }
@@ -1231,7 +1238,7 @@ input {
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--line);
-  padding: 32px clamp(18px, 4vw, 48px) 48px;
+  padding: 32px clamp(18px, 5vw, 80px) 48px;
   background: #030508;
 }
 
