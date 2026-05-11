@@ -231,10 +231,7 @@ function setupNav() {
 }
 
 function setupLangToggle() {
-  const btn = document.querySelector("[data-lang-toggle]");
-  btn?.addEventListener("click", () => {
-    applyTranslations(currentLang === "en" ? "ar" : "en");
-  });
+  // Arabic button is displayed for branding; full RTL translation is disabled for now.
 }
 
 function setupScrollHints() {
