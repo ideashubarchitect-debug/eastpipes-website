@@ -1619,7 +1619,7 @@ input {
   inset: 0;
   z-index: 2;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(5, 6, 8, 0.1), rgba(5, 6, 8, 0.82));
+  background: linear-gradient(180deg, rgba(5, 6, 8, 0.05) 0%, rgba(11, 30, 61, 0.55) 45%, rgba(5, 8, 14, 0.92) 100%);
 }
 
 .story-card__body {
@@ -1637,6 +1637,7 @@ input {
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--accent);
+  text-shadow: 0 1px 10px rgba(11, 30, 61, 0.75);
 }
 
 .story-card__title {
@@ -1644,12 +1645,16 @@ input {
   font-family: var(--font-display);
   font-weight: 400;
   font-size: 22px;
+  color: #ffffff;
+  text-shadow: 0 2px 18px rgba(11, 30, 61, 0.55);
 }
 
 .story-card__excerpt {
   margin: 0;
-  color: var(--text-muted);
+  color: rgba(242, 244, 248, 0.88);
   font-size: 14px;
+  line-height: 1.5;
+  text-shadow: 0 1px 12px rgba(11, 30, 61, 0.65);
 }
 
 /* Feature band */
